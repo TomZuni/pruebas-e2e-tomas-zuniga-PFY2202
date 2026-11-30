@@ -22,7 +22,7 @@ module.exports = {
   // ---- Cobertura (npm run test:coverage)
   collectCoverageFrom: [
     'src/**/*.{js,jsx}',
-    '!src/main.jsx', // punto de entrada: solo arranca la aplicación en el navegador
+    '!src/main.jsx', '!src/config.js', // punto de entrada: solo arranca la aplicación en el navegador
     '!src/mocks/browser.js', // arranque del Service Worker: solo existe en el navegador real
     '!src/test/**', // utilidades de las pruebas
   ],

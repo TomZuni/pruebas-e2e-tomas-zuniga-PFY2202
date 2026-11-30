@@ -14,3 +14,6 @@ afterEach(() => {
 })
 
 afterAll(() => servidor.close())
+
+// jsdom no implementa scrollTo; el Layout lo llama al cambiar de página.
+beforeAll(() => { window.scrollTo = () => {} })

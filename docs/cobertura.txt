@@ -1,0 +1,65 @@
+-----------------------------|---------|----------|---------|---------|-------------------
+File                         | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-----------------------------|---------|----------|---------|---------|-------------------
+All files                    |   99.46 |     96.9 |   99.34 |     100 |                   
+ src                         |   95.65 |      100 |   85.71 |     100 |                   
+  App.jsx                    |     100 |      100 |     100 |     100 |                   
+  estilos.js                 |     100 |      100 |     100 |     100 |                   
+  utils.js                   |   94.44 |      100 |   83.33 |     100 |                   
+ src/components              |     100 |    98.79 |     100 |     100 |                   
+  AvisoRespaldo.jsx          |     100 |      100 |     100 |     100 |                   
+  Cargando.jsx               |     100 |      100 |     100 |     100 |                   
+  ControlCantidad.jsx        |     100 |      100 |     100 |     100 |                   
+  EstadoVacio.jsx            |     100 |      100 |     100 |     100 |                   
+  Estrellas.jsx              |     100 |      100 |     100 |     100 |                   
+  FiltroChips.jsx            |     100 |      100 |     100 |     100 |                   
+  IndicadorCarga.jsx         |     100 |      100 |     100 |     100 |                   
+  InsigniaDisponibilidad.jsx |     100 |      100 |     100 |     100 |                   
+  Layout.jsx                 |     100 |      100 |     100 |     100 |                   
+  MensajeError.jsx           |     100 |      100 |     100 |     100 |                   
+  MenuPrincipal.jsx          |     100 |      100 |     100 |     100 |                   
+  PanelPruebas.jsx           |     100 |      100 |     100 |     100 |                   
+  Peticion.jsx               |     100 |      100 |     100 |     100 |                   
+  TarjetaDestino.jsx         |     100 |      100 |     100 |     100 |                   
+  TarjetaHotel.jsx           |     100 |      100 |     100 |     100 |                   
+  TarjetaVuelo.jsx           |     100 |       95 |     100 |     100 | 46                
+ src/context                 |     100 |      100 |     100 |     100 |                   
+  ViajeContext.jsx           |     100 |      100 |     100 |     100 |                   
+ src/hooks                   |   97.22 |    92.85 |     100 |     100 |                   
+  useApi.js                  |     100 |      100 |     100 |     100 |                   
+  useCargaGlobal.js          |     100 |      100 |     100 |     100 |                   
+  useConsulta.js             |   96.29 |    91.66 |     100 |     100 | 33                
+  useGraphQL.js              |     100 |      100 |     100 |     100 |                   
+  useViaje.js                |     100 |      100 |     100 |     100 |                   
+ src/mocks                   |     100 |      100 |     100 |     100 |                   
+  datos.js                   |     100 |      100 |     100 |     100 |                   
+  esquema.js                 |     100 |      100 |     100 |     100 |                   
+  graphql.js                 |     100 |      100 |     100 |     100 |                   
+  handlers.js                |     100 |      100 |     100 |     100 |                   
+  modo.js                    |     100 |      100 |     100 |     100 |                   
+ src/pages                   |     100 |    95.45 |     100 |     100 |                   
+  Destinos.jsx               |     100 |      100 |     100 |     100 |                   
+  DetalleDestino.jsx         |     100 |       90 |     100 |     100 | 47                
+  Hoteles.jsx                |     100 |      100 |     100 |     100 |                   
+  Inicio.jsx                 |     100 |      100 |     100 |     100 |                   
+  MiViaje.jsx                |     100 |    95.45 |     100 |     100 | 98                
+  NoEncontrada.jsx           |     100 |      100 |     100 |     100 |                   
+  Vuelos.jsx                 |     100 |      100 |     100 |     100 |                   
+ src/servicios               |     100 |    93.18 |     100 |     100 |                   
+  api.js                     |     100 |    93.18 |     100 |     100 | 40,104,160        
+  consultas.js               |     100 |      100 |     100 |     100 |                   
+  estadoCarga.js             |     100 |      100 |     100 |     100 |                   
+-----------------------------|---------|----------|---------|---------|-------------------
+
+=============================== Coverage summary ===============================
+Statements   : 99.46% ( 375/377 )
+Branches     : 96.9% ( 219/226 )
+Functions    : 99.34% ( 151/152 )
+Lines        : 100% ( 331/331 )
+================================================================================
+
+Test Suites: 11 passed, 11 total
+Tests:       162 passed, 162 total
+Snapshots:   0 total
+Time:        6.903 s
+Ran all test suites.
