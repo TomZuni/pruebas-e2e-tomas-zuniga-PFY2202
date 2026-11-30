@@ -56,7 +56,7 @@ Después de `npm run test:coverage` se puede abrir `coverage/index.html` para ve
 
 | Archivo | Qué cubre |
 |---|---|
-| `src/utils.test.js` | Formato de precios y fechas, duración de vuelos, cálculo de totales. |
+| `src/utils.test.js` | Formato de precios, fechas, horas y duración de vuelos; recarga de página. |
 | `src/servicios/__tests__/api.test.js` | Cliente HTTP: caché de 5 min, deduplicación de peticiones en curso, timeout de 8 s, clasificación de errores (red, tiempo, 404, servidor, GraphQL, respuesta inválida) y respaldo en `localStorage`. |
 | `src/servicios/__tests__/estadoCarga.test.js` | Contador global de peticiones activas. |
 | `src/mocks/__tests__/` | Esquema GraphQL, handlers REST/GraphQL y los modos de prueba (lento, error 500, error GraphQL, sin conexión, colgado). |
