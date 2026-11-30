@@ -18,3 +18,6 @@ export const formatoDuracion = (minutos) => {
   const resto = minutos % 60
   return resto === 0 ? `${horas} h` : `${horas} h ${resto} min`
 }
+
+// Recarga la página. Está en una función aparte para poder reemplazarla en las pruebas automáticas.
+export const recargarPagina = () => window.location.reload()

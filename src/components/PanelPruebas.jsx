@@ -3,17 +3,18 @@
 import { MODOS, leerModo, guardarModo } from '../mocks/modo.js'
 import { borrarRespaldos } from '../servicios/api.js'
 import { botonSecundario } from '../estilos.js'
+import { recargarPagina } from '../utils.js'
 
 export default function PanelPruebas() {
   const modoActual = leerModo()
 
   const elegir = (modo) => {
     guardarModo(modo)
-    window.location.reload() // se recarga para empezar sin la caché en memoria
+    recargarPagina() // se recarga para empezar sin la caché en memoria
   }
   const olvidarRespaldo = () => {
     borrarRespaldos()
-    window.location.reload()
+    recargarPagina()
   }
 
   return (

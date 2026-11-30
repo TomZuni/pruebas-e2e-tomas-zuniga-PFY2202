@@ -8,9 +8,10 @@
 //  - Carga: avisa a la interfaz cuando una petición empieza y termina.
 //  - Respaldo: guarda la última respuesta buena para poder mostrarla si el servidor falla.
 import { peticionIniciada, peticionTerminada } from './estadoCarga.js'
+import { BASE_URL } from '../config.js'
 
-const URL_REST = `${import.meta.env.BASE_URL}api`
-const URL_GRAPHQL = `${import.meta.env.BASE_URL}graphql`
+const URL_REST = `${BASE_URL}api`
+const URL_GRAPHQL = `${BASE_URL}graphql`
 const TIEMPO_MAXIMO = 8000 // ms: si el servidor no responde en 8 s, se corta la petición
 const VIGENCIA_CACHE = 5 * 60 * 1000 // 5 minutos
 
@@ -74,6 +75,12 @@ export function borrarRespaldos() {
   } catch {
     /* sin almacenamiento no hay nada que borrar */
   }
+}
+
+// Vacía el caché en memoria y las peticiones en curso (se usa al empezar cada prueba automática).
+export function vaciarCache() {
+  cache.clear()
+  enCurso.clear()
 }
 
 // Devuelve lo que hay en caché para una clave (si sigue vigente) o undefined.
