@@ -30,6 +30,6 @@ module.exports = {
   coverageReporters: ['text', 'text-summary', 'html', 'lcov'],
   // La actividad pide al menos 50% en sentencias, funciones y líneas.
   coverageThreshold: {
-    global: { statements: 50, functions: 50, lines: 50 },
+    global: { statements: 90, functions: 90, lines: 90 },
   },
 }

@@ -61,5 +61,5 @@ Lines        : 100% ( 331/331 )
 Test Suites: 11 passed, 11 total
 Tests:       162 passed, 162 total
 Snapshots:   0 total
-Time:        6.903 s
+Time:        5.205 s, estimated 6 s
 Ran all test suites.

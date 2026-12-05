@@ -2,3 +2,5 @@ node_modules
 dist
 *.log
 coverage/
+cypress/screenshots/
+cypress/videos/
