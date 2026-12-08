@@ -36,6 +36,7 @@ npm run test:coverage      # con reporte de cobertura (coverage/index.html)
 # Pruebas E2E (Cypress)
 npm run e2e                # levanta la app y ejecuta todas las pruebas en consola (modo headless)
 npm run e2e:abrir          # levanta la app y abre la interfaz de Cypress para verlas paso a paso
+![Resultado Cypress](docs/e2e-resultado.png)
 
 # Calidad de código
 npm run lint
