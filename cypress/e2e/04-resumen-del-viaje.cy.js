@@ -16,11 +16,11 @@ describe('Mi viaje: noches, total y validaciones', () => {
 
     cy.get('[data-total]').should('contain', '704.940') // 5 noches
     cy.get('[aria-label="Noches de hotel"]').should('exist')
-    cy.contains('button', 'Sumar uno').click()
+    cy.get('button[aria-label^="Sumar uno"]').click() // el botón muestra "+"; su nombre está en aria-label
     cy.get('[data-total]').should('contain', '794.930') // 6 noches
-    cy.contains('button', 'Restar uno').click()
+    cy.get('button[aria-label^="Restar uno"]').click()
     cy.get('[data-total]').should('contain', '704.940') // vuelve a 5 noches
-    cy.contains('button', 'Restar uno').click()
+    cy.get('button[aria-label^="Restar uno"]').click()
     cy.get('[data-total]').should('contain', '614.950') // 4 noches
   })
 
