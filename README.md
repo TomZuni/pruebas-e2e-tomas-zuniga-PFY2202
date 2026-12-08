@@ -36,7 +36,6 @@ npm run test:coverage      # con reporte de cobertura (coverage/index.html)
 # Pruebas E2E (Cypress)
 npm run e2e                # levanta la app y ejecuta todas las pruebas en consola (modo headless)
 npm run e2e:abrir          # levanta la app y abre la interfaz de Cypress para verlas paso a paso
-![Resultado Cypress](docs/e2e-resultado.png)
 
 # Calidad de código
 npm run lint
@@ -52,6 +51,8 @@ npm run dev
 `npm run e2e` usa `start-server-and-test`: enciende `npm run dev` (puerto 5173), espera a que responda y ejecuta `cypress run`; al terminar apaga el servidor. Las respuestas del backend las entrega el mock de MSW que ya viene dentro de la aplicación, por lo que **no se necesita ningún servidor externo**.
 
 ## Pruebas E2E con Cypress
+
+![Resultado Cypress](docs/e2e-resultado.png)
 
 Configuración en [`cypress.config.js`](cypress.config.js); pruebas en `cypress/e2e/`; comandos reutilizables en `cypress/support/comandos.js` (`cy.abrir`, `cy.elegirVuelo`, `cy.elegirHotel`).
 
