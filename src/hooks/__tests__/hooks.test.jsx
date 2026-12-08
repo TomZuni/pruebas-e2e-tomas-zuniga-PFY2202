@@ -63,6 +63,9 @@ describe('useApi (REST)', () => {
     const { result } = renderHook(() => useApi(rutas.destinos))
     expect(result.current.cargando).toBe(false)
     expect(result.current.datos).toHaveLength(3)
+    // el hook igual confirma la consulta en segundo plano; se espera ese último paso para cerrar la prueba limpia
+    await act(async () => {})
+    expect(result.current.datos).toHaveLength(3)
   })
 
   test('al cambiar de ruta vuelve a cargar los datos de la nueva', async () => {
